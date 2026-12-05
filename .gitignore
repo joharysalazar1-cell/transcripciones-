@@ -1,0 +1,5 @@
+/.venv/
+/.whisper/
+/.bootstrap/
+__pycache__/
+/transcripciones/
